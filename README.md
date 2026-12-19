@@ -1,11 +1,11 @@
 ﻿<div align="center">
   <img src="banner.svg" alt="Misfar Mohammed - Informatics Engineering Student" width="100%" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=67E8F9&center=true&vCenter=true&width=680&lines=Aspiring+Software+Developer;Web+and+Backend+Development;Learning+by+Building;Turning+Ideas+into+Projects" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A3E635&center=true&vCenter=true&width=680&lines=Aspiring+Software+Developer;Web+and+Backend+Development;Learning+by+Building;Turning+Ideas+into+Projects" alt="Animated introduction" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=Misfar-Mohammed&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/Misfar-Mohammed?tab=followers"><img src="https://img.shields.io/github/followers/Misfar-Mohammed?label=Followers&style=flat&color=blue" alt="GitHub followers" /></a>
-  <a href="https://github.com/Misfar-Mohammed?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-6366f1?style=flat" alt="Explore projects" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Misfar-Mohammed&label=Profile%20Views&color=16a34a&style=flat" alt="Profile views" />
+  <a href="https://github.com/Misfar-Mohammed?tab=followers"><img src="https://img.shields.io/github/followers/Misfar-Mohammed?label=Followers&style=flat&color=16a34a" alt="GitHub followers" /></a>
+  <a href="https://github.com/Misfar-Mohammed?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-16a34a?style=flat" alt="Explore projects" /></a>
 </div>
 
 ---
@@ -22,10 +22,10 @@ I am an undergraduate Informatics Engineering student at Nusa Putra University. 
 ## Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Misfar-Mohammed/smart-queue-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=smart-queue-system&theme=tokyonight&hide_border=true" alt="SmartQueue repository card" /></a>
-  <a href="https://github.com/Misfar-Mohammed/Midterm-2005342004231"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Midterm-2005342004231&theme=tokyonight&hide_border=true" alt="RentEase repository card" /></a>
-  <a href="https://github.com/Misfar-Mohammed/Lost-Found-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Lost-Found-API&theme=tokyonight&hide_border=true" alt="Lost and Found API repository card" /></a>
-  <a href="https://github.com/Misfar-Mohammed/flashform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=flashform&theme=tokyonight&hide_border=true" alt="FlashForm repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/smart-queue-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=smart-queue-system&theme=github_dark&hide_border=true" alt="SmartQueue repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/Midterm-2005342004231"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Midterm-2005342004231&theme=github_dark&hide_border=true" alt="RentEase repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/Lost-Found-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Lost-Found-API&theme=github_dark&hide_border=true" alt="Lost and Found API repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/flashform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=flashform&theme=github_dark&hide_border=true" alt="FlashForm repository card" /></a>
 </div>
 
 ## Projects and University Assignments
@@ -58,13 +58,13 @@ I am an undergraduate Informatics Engineering student at Nusa Putra University. 
 ## GitHub Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Misfar-Mohammed&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Misfar-Mohammed&theme=github_dark&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" width="100%" />
 </div>
 
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misfar-Mohammed&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misfar-Mohammed&theme=github&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
 </div>
 
 ## Contribution Snake
@@ -83,15 +83,15 @@ A live snapshot of my public GitHub activity, coding languages, and contribution
 
 <div align="center">
   <a href="https://github.com/Misfar-Mohammed">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Misfar-Mohammed&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&border_radius=12&theme=tokyonight&card_width=420" alt="Misfar's GitHub overview statistics" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Misfar-Mohammed&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&border_radius=12&theme=github_dark&card_width=420" alt="Misfar's GitHub overview statistics" />
   </a>
   <a href="https://github.com/Misfar-Mohammed?tab=repositories">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Misfar-Mohammed&layout=donut&langs_count=6&hide_border=true&border_radius=12&theme=tokyonight&card_width=320" alt="Most used programming languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Misfar-Mohammed&layout=donut&langs_count=6&hide_border=true&border_radius=12&theme=github_dark&card_width=320" alt="Most used programming languages" />
   </a>
 </div>
 
 <div align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=Misfar-Mohammed&theme=tokyonight&hide_border=true&border_radius=12&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak and activity" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=Misfar-Mohammed&theme=github_dark&hide_border=true&border_radius=12&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak and activity" />
 </div>
 
 <div align="center">
@@ -107,3 +107,4 @@ A live snapshot of my public GitHub activity, coding languages, and contribution
   <br /><br />
   Thanks for visiting my profile!
 </div>
+
