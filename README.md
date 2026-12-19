@@ -1,13 +1,16 @@
 ﻿<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Misfar+Mohammed+%F0%9F%91%8B;Informatics+Engineering+Student;Aspiring+Software+Developer;Building+projects+and+learning+every+day" alt="Animated introduction" />
+  <img src="banner.svg" alt="Misfar Mohammed - Informatics Engineering Student" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=67E8F9&center=true&vCenter=true&width=680&lines=Aspiring+Software+Developer;Web+and+Backend+Development;Learning+by+Building;Turning+Ideas+into+Projects" alt="Animated introduction" />
   <br />
   <img src="https://komarev.com/ghpvc/?username=Misfar-Mohammed&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/Misfar-Mohammed?tab=followers"><img src="https://img.shields.io/github/followers/Misfar-Mohammed?label=Followers&style=flat&color=blue" alt="GitHub followers" /></a>
+  <a href="https://github.com/Misfar-Mohammed?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-6366f1?style=flat" alt="Explore projects" /></a>
 </div>
 
 ---
 
-### About Me
+## About Me
 
 I am an undergraduate Informatics Engineering student at Nusa Putra University. I enjoy building practical applications, learning new technologies, and improving my software development skills.
 
@@ -16,31 +19,27 @@ I am an undergraduate Informatics Engineering student at Nusa Putra University. 
 - Learning through personal projects and university coursework
 - Always open to learning, collaboration, and new challenges
 
----
+## Featured Projects
 
-## Personal Projects and Portfolio
+<div align="center">
+  <a href="https://github.com/Misfar-Mohammed/smart-queue-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=smart-queue-system&theme=tokyonight&hide_border=true" alt="SmartQueue repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/Midterm-2005342004231"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Midterm-2005342004231&theme=tokyonight&hide_border=true" alt="RentEase repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/Lost-Found-API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=Lost-Found-API&theme=tokyonight&hide_border=true" alt="Lost and Found API repository card" /></a>
+  <a href="https://github.com/Misfar-Mohammed/flashform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Misfar-Mohammed&repo=flashform&theme=tokyonight&hide_border=true" alt="FlashForm repository card" /></a>
+</div>
 
-Projects developed independently or as ongoing portfolio work.
+## Projects and University Assignments
 
-| Repository | Description | Technologies |
+| Category | Repository | Description |
 |---|---|---|
-| [SmartQueue](https://github.com/Misfar-Mohammed/smart-queue-system) | Multi-shop digital queue management with QR-based customer registration and owner dashboards. | Python, Flask, JavaScript, Supabase |
-| [FlashForm](https://github.com/Misfar-Mohammed/flashform) | TypeScript web application project. | TypeScript |
-| [Personal Landing Page](https://github.com/Misfar-Mohammed/Personal-Landing-Page) | Personal website and portfolio landing page. | HTML, CSS, JavaScript |
+| Personal project | [SmartQueue](https://github.com/Misfar-Mohammed/smart-queue-system) | Multi-shop digital queue management with QR-based customer registration and owner dashboards. |
+| Personal project | [FlashForm](https://github.com/Misfar-Mohammed/flashform) | TypeScript web application project. |
+| Portfolio | [Personal Landing Page](https://github.com/Misfar-Mohammed/Personal-Landing-Page) | Personal website and portfolio landing page. |
+| University assignment | [Lost and Found API](https://github.com/Misfar-Mohammed/Lost-Found-API) | REST API for reporting and managing lost and found items. |
+| University project | [RentEase](https://github.com/Misfar-Mohammed/Midterm-2005342004231) | Vehicle rental marketplace developed as a university project. |
+| Group assignment | [Group Assignment](https://github.com/Misfar-Mohammed/group-assignment) | Collaborative university coursework. |
 
-## University Projects and Assignments
-
-Projects created as part of university modules, assessments, and collaborative coursework.
-
-| Repository | Description | Main focus |
-|---|---|---|
-| [Lost and Found API](https://github.com/Misfar-Mohammed/Lost-Found-API) | REST API for reporting and managing lost and found items. | Node.js, Express, REST API |
-| [RentEase](https://github.com/Misfar-Mohammed/Midterm-2005342004231) | Vehicle rental marketplace developed as a university project. | Web development, authentication, database |
-| [Group Assignment](https://github.com/Misfar-Mohammed/group-assignment) | Collaborative university coursework. | Group project |
-
-## Programming Coursework and Practice
-
-Smaller repositories used for programming exercises, class activities, and learning fundamentals.
+## Programming Coursework
 
 **Java:** [20 If/Else Java Exercises](https://github.com/Misfar-Mohammed/20_If_Else_Java_Exercises)
 
@@ -56,7 +55,27 @@ Smaller repositories used for programming exercises, class activities, and learn
   <img src="https://skillicons.dev/icons?i=js,python,java,html,css,ts,nodejs,express,flask,postgres,supabase,git,github,vscode,postman" alt="Technologies and tools" />
 </div>
 
----
+## GitHub Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Misfar-Mohammed&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" width="100%" />
+</div>
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misfar-Mohammed&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+</div>
+
+## Contribution Snake
+
+The contribution animation is generated automatically every day by GitHub Actions.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Misfar-Mohammed/Misfar-Mohammed/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Misfar-Mohammed/Misfar-Mohammed/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Misfar-Mohammed/Misfar-Mohammed/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 ## GitHub Statistics
 
